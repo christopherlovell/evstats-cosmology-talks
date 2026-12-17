@@ -310,9 +310,9 @@ First NIRCam images: bright candidates at $z \approx 10$–$17$ within weeks <sp
 Masses revised down <span class="ref">Desprez+24; Wang+24</span>; interlopers: CEERS-93316, photo-$z \approx 16.4$ → $z_{\rm spec} = 4.91$ <span class="ref">Arrabal Haro+23</span>
 
 </div></div>
-<div class="trow"><div class="yr us">2024–25</div><div class="txt">
+<div class="trow"><div class="yr jw">2023–25</div><div class="txt">
 
-More EVS tests: ultramassive quiescent galaxies at $3 < z < 5$ need extreme formation physics, but no conflict with ΛCDM <span class="ref">Carnall+24</span>; cosmic variance and environment ease the tension further <span class="ref">Jespersen+25a,b</span>
+Ultramassive passive galaxies at $3 < z < 5$ <span class="ref">Carnall+23, 24; Glazebrook+24</span>, and a massive passive galaxy at $z = 7.3$ <span class="ref">Weibel+25</span>
 
 </div></div>
 <div class="trow"><div class="yr jw">2024–26</div><div class="txt">
@@ -331,6 +331,7 @@ More EVS tests: ultramassive quiescent galaxies at $3 < z < 5$ need extreme form
 - Boylan-Kolchin 23 (Nat. Astron. 7, 731): eps(z~9) = 0.99, eps(z~7.5) = 0.84; consistency within the errors needs eps >= 0.57, against typical 0.1-0.3.
 - Arrabal Haro+23 (Nature 622, 707): CEERS-93316 at z_spec = 4.912; dust plus strong lines mimicked a z ~ 16 break.
 - Carniani+24: GS-z14-0 at z = 14.32 (14.18 from ALMA [OIII]), GS-z14-1 at 13.90. MoM-z14 at z = 14.44.
+- Passive galaxies: Carnall+23 (Nature 619, 716), GS-9209, a massive quiescent galaxy at z = 4.658; Glazebrook+24, ZF-UDS-7329, an extraordinarily massive galaxy at z ~ 3.2 that formed its stars at z ~ 11; Weibel+25 (ApJ 983, 11), RUBIES, a massive quiescent galaxy at z = 7.3.
 - Carnall+24 (EXCELS, MNRAS 534, 325; arXiv:2405.02242): EVS applied to ultramassive quiescent galaxies at 3 < z < 5 (with SFH reconstructions of their earlier assembly): unlikely in their area, implying extreme galaxy formation physics in the first billion years, but no conflict with LCDM.
 - Jespersen+25a (ApJ 982, 23): cosmic variance broadens the EVS and lowers its median for small fields (slide on limitations). Jespersen, Carnall & Lovell 25b (ApJ 988, L19; arXiv:2507.05340): conditioning the EVS on each galaxy's environment, the quiescent galaxies are much less of a tension.
 - Spectroscopic (filled) vs photometric (open) markers match the plots in Results 1 and 2.
