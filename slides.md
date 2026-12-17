@@ -231,8 +231,8 @@ $$
 
 <EvsDemo :step="$clicks" />
 
-- A bigger survey means more draws: the maximum moves along the tail, and **narrows**
-- A single object beyond the predicted maximum is, in principle, **falsifying**
+- A bigger survey means more draws: the maximum moves along the tail
+- A single object beyond the predicted contours is, in principle, **falsifying**
 
 <div class="ref">Fisher & Tippett 1928; Gumbel 1958</div>
 
