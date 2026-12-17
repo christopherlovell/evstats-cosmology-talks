@@ -159,6 +159,24 @@ Before a galaxy can break cosmology, it has to be too bright for the survey that
 -->
 
 ---
+
+<div class="discuss">
+<div class="half">
+<div class="eyebrow">Theo</div>
+<h2>Discussion of the results from a personal perspective</h2>
+</div>
+<div class="half">
+<div class="eyebrow">Christian</div>
+<h2>One way in which the cosmology community should change or update their beliefs or intuitions because of this research</h2>
+</div>
+</div>
+
+<!--
+- Theo: the results from a personal perspective.
+- Christian: one belief or intuition the community should update.
+-->
+
+---
 hide: true
 ---
 
