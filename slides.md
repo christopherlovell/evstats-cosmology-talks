@@ -345,7 +345,17 @@ Ultramassive passive galaxies at $3 < z < 5$ <span class="ref">Carnall+23, 24; G
 
 $M_\star = f_{\rm b}\, f_\star\, M_{\rm halo}$: the EVS of the halo mass function, times the baryon fraction and a lognormal stellar fraction
 
-<div class="grid grid-cols-2 gap-4 mt-3">
+<svg viewBox="0 0 1000 120" class="w-full block mt-1" style="height: 4.4rem" aria-hidden="true">
+  <defs>
+    <marker id="labbe-arrow-head" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#555" />
+    </marker>
+  </defs>
+  <path d="M 250 112 C 330 -10, 670 -10, 735 100" fill="none" stroke="#555" stroke-width="9" stroke-linecap="round"
+        marker-end="url(#labbe-arrow-head)" />
+</svg>
+
+<div class="grid grid-cols-2 gap-4">
 <div>
 <img src="/figures/labbe_2023.png" class="fig" alt="the 2023 figure: Labbe+22 masses at the all-baryon limit">
 <div class="caption">2023: the original (arXiv) masses</div>
