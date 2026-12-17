@@ -1,0 +1,21 @@
+{
+  "name": "evstats-cosmology-talks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export:pdf": "slidev export --per-slide --executable-path /snap/bin/chromium --output evs_cosmology_talks.pdf --timeout 60000 --wait 2500",
+    "export:clicks": "node tools/export_clicks.mjs evs_cosmology_talks.pdf"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.19.0",
+    "@slidev/theme-default": "latest",
+    "katex": "^0.18.4",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1",
+    "playwright-chromium": "^1.62.1"
+  }
+}

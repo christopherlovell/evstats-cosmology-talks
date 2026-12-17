@@ -1,0 +1,28 @@
+# talk style: the tessera decks' matplotlibrc, scaled up for a square video
+# frame (1 inch of figure ~ 100 px of the 760 px slide canvas)
+savefig.dpi : 250
+savefig.bbox : tight
+savefig.pad_inches : 0.04
+font.sans-serif : Arial
+# math in DejaVu Sans, as in the paper: Arial italic has no distinct nu
+mathtext.fontset : dejavusans
+font.size : 14
+axes.labelsize : 16
+axes.linewidth : 0.8
+axes.labelcolor : 333333
+xtick.labelsize : 13
+ytick.labelsize : 13
+xtick.color : 333333
+ytick.color : 333333
+xtick.direction : in
+ytick.direction : in
+xtick.top : True
+ytick.right : True
+xtick.minor.visible : True
+ytick.minor.visible : True
+xtick.major.size : 5
+ytick.major.size : 5
+xtick.minor.size : 2.5
+ytick.minor.size : 2.5
+legend.frameon : False
+legend.fontsize : 13

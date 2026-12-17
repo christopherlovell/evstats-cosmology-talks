@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.slidev/
+__pycache__/
+# exports: rebuild with `npm run export:clicks`
+*.pdf

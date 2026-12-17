@@ -1,0 +1,210 @@
+/* Global styles, loaded automatically by Slidev. The tessera decks' white
+   design (Arial, semibold #444 headings, square bullets, coloured boxes),
+   on a square 760 px canvas for the Cosmology Talks video frame. */
+
+:root {
+  --c-text: #1c1c1c;
+  --c-accent: #0b6bc4;
+  --c-hot: #c0102f;
+  --c-box-blue: #dce9f7;
+  --c-box-green: #ddefdb;
+  --c-box-red: #fbe9e5;
+}
+
+.slidev-layout {
+  background: #fff;
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.4;
+  padding: 1.5rem 1.9rem 2rem;
+}
+.slidev-layout.title-slide { color: var(--c-text); padding: 0; }
+
+.slidev-layout h1 {
+  color: #444;
+  font-weight: 600;
+  font-size: 1.55rem;
+  line-height: 1.2;
+  margin-bottom: 0.7rem;
+}
+.slidev-layout h1 + p { opacity: 1; }
+
+.slidev-layout ul { list-style: square; }
+.slidev-layout li { margin: 0.35rem 0; line-height: 1.35; }
+.slidev-layout li::marker { color: #666; }
+.slidev-layout p { margin: 0.4rem 0; }
+
+/* small caps label above a title ("Result 1", "Background") */
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #888;
+  margin-bottom: 0.15rem;
+}
+
+.hl { color: var(--c-accent); font-weight: 600; }
+.hot { color: var(--c-hot); font-weight: 600; }
+.op75 { opacity: 0.75; }
+.ref { color: #808080; font-size: 0.72rem; white-space: nowrap; }
+.small { font-size: 0.85rem; }
+
+/* full-width figure */
+.fig { display: block; width: 100%; height: auto; margin: 0 auto; }
+
+/* stacked figures that cross-fade on click: the first is in flow and sets the
+   size, the rest sit on top of it */
+.stack { position: relative; }
+.stack > img { display: block; width: 100%; height: auto; }
+.stack > img + img, .stack > .over { position: absolute; inset: 0; }
+.stack img { transition: opacity 0.5s ease !important; }
+
+/* coloured info boxes */
+.box-blue, .box-green, .box-red, .box-grey {
+  border-radius: 10px;
+  padding: 0.55rem 0.8rem 0.55rem 0.6rem;
+  font-size: 0.95rem;
+}
+.box-blue { background: var(--c-box-blue); }
+.box-green { background: var(--c-box-green); }
+.box-red { background: var(--c-box-red); }
+.box-grey { background: #f2f2f2; }
+.box-blue li::marker { color: #4472c4; }
+.box-green li::marker { color: #538135; }
+.box-red li::marker { color: #a2260c; }
+.box-blue ul, .box-green ul, .box-red ul, .box-grey ul { padding-left: 1.1rem; margin: 0; }
+.box-blue li, .box-green li, .box-red li, .box-grey li { margin: 0.2rem 0; line-height: 1.3; }
+.box-blue p, .box-green p, .box-red p, .box-grey p { margin: 0.15rem 0; }
+.box-blue .eyebrow, .box-green .eyebrow, .box-red .eyebrow, .box-grey .eyebrow { color: #555; }
+
+/* the take-away line under a figure */
+.takeaway {
+  border-left: 4px solid var(--c-accent);
+  padding: 0.2rem 0 0.2rem 0.7rem;
+  font-size: 0.95rem;
+  color: #333;
+  margin-top: 0.5rem;
+}
+.takeaway p { margin: 0; }
+
+/* section slides */
+.slidev-layout.section { display: flex; flex-direction: column; justify-content: center; }
+.slidev-layout.section h1 { font-size: 2.3rem; margin-bottom: 0.5rem; }
+.slidev-layout.section .sec-list { font-size: 1.1rem; color: #666; margin-top: 1rem; list-style: none; padding: 0; }
+.slidev-layout.section .sec-list li { margin: 0.45rem 0; }
+
+/* dated rows (history slides) */
+.trow { display: grid; grid-template-columns: 4.6rem 1fr; gap: 0.75rem; align-items: start; margin: 0.8rem 0; }
+.trow .yr {
+  background: #444;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-align: center;
+  border-radius: 6px;
+  padding: 0.18rem 0;
+  margin-top: 0.1rem;
+}
+.trow .yr.jw { background: #b0631a; }
+.trow .yr.us { background: var(--c-hot); }
+.trow .txt { font-size: 1.06rem; line-height: 1.4; }
+.trow .txt p { margin: 0; }
+
+/* cluster cards */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
+.card { border: 1.5px solid #ddd; border-radius: 10px; padding: 0.6rem 0.65rem; font-size: 0.9rem; line-height: 1.35; }
+.card .name { font-weight: 700; color: #333; font-size: 0.92rem; }
+.card .num { color: var(--c-accent); font-weight: 600; margin: 0.25rem 0; }
+
+/* figure captions */
+.caption { font-size: 0.72rem; color: #777; text-align: center; margin-top: 0.15rem; line-height: 1.3; }
+
+/* the systematics budget (horizontal bars, built with flex) */
+.budget { font-size: 0.98rem; }
+.budget .row { display: grid; grid-template-columns: 13rem 1fr; align-items: center; gap: 0.8rem; margin: 0.7rem 0; }
+.budget .lab { text-align: right; color: #444; line-height: 1.2; }
+.budget .lab small { display: block; color: #888; font-size: 0.78rem; }
+.budget .track { height: 1.5rem; display: flex; align-items: center; gap: 0.5rem; }
+.budget .bar { height: 100%; border-radius: 3px; background: #6a9bd8; }
+.budget .bar.sfh { background: var(--c-accent); }
+.budget .bar.ref { background: repeating-linear-gradient(45deg, #bbb 0 6px, #d8d8d8 6px 12px); }
+.budget .val { font-weight: 700; color: #333; }
+.budget .rule { border-top: 1.5px dashed #bbb; margin: 0.6rem 0 0.5rem; }
+
+/* method pipeline (vertical steps) */
+.steps { display: flex; flex-direction: column; gap: 0.5rem; }
+.step { display: grid; grid-template-columns: 2rem 1fr; gap: 0.6rem; align-items: center;
+        background: #f4f6f9; border-radius: 10px; padding: 0.7rem 0.8rem; }
+.step .n { width: 1.75rem; height: 1.75rem; border-radius: 999px; background: var(--c-accent); color: #fff;
+           font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; }
+.step .what { font-size: 1.02rem; line-height: 1.38; color: #444; }
+.step .what b { color: #222; }
+.step .katex { font-size: 1.02em; }
+.step-arrow { text-align: center; color: #aaa; font-size: 0.9rem; line-height: 0.5; }
+
+/* sample table (z > 13 slide) */
+.stable { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+.stable td, .stable th { padding: 0.28rem 0.4rem; border-bottom: 1px solid #e3e3e3; text-align: left; }
+.stable th { color: #777; font-weight: 600; border-bottom: 1.5px solid #aaa; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.stable td.s { font-weight: 700; white-space: nowrap; }
+.stable tr { transition: opacity 0.5s ease; }
+
+/* per-slide footer (global-bottom.vue) */
+.deck-footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 1rem 0.4rem;
+  font-size: 0.6rem;
+  color: #888;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* title slide */
+.title-banner {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 58%;
+  object-fit: cover;
+  -webkit-mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+}
+.slidev-layout h1.title-main {
+  color: #111;
+  font-size: 2.35rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 0.5rem;
+}
+.title-sub { font-size: 1.15rem; color: #555; line-height: 1.35; }
+
+/* text-only slides: larger type for the video frame */
+.big { font-size: 1.22rem; }
+.big li { margin: 0.9rem 0; line-height: 1.4; }
+.box-blue.roomy, .box-green.roomy { font-size: 1em; padding: 0.8rem 1rem 0.8rem 0.8rem; }
+.box-blue.roomy li, .box-green.roomy li { margin: 0.55rem 0; }
+
+/* title slide: the three presenters */
+.presenters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; margin-top: 0.3rem; }
+.pres { padding: 0; }
+.pres .nm { font-weight: 700; color: #111; font-size: 1.08rem; line-height: 1.25; }
+.pres .af { font-size: 0.74rem; color: #666; line-height: 1.3; margin-top: 0.1rem; }
+
+/* cluster cards stacked beside an image */
+.cards-col { display: flex; flex-direction: column; gap: 0.55rem; }
+
+/* image credit line */
+.credit { font-size: 0.56rem; color: #888; line-height: 1.3; margin-top: 0.25rem; }
+
+/* elements cross-faded by $clicks */
+.swap { transition: opacity 0.5s ease; }
+
+/* spec-z / photo-z markers in tables, matching the filled / open plot symbols */
+.mk { color: crimson; font-size: 0.95em; }
