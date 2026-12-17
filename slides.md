@@ -580,7 +580,7 @@ Only the **star formation history** moves the prediction by more than 1σ (about
 
 # COSMOS-Web: right where we expect
 
-<img src="/figures/cosmosweb.png" class="fig" style="width: 86%" alt="F150W and F444W predictions over COSMOS-Web, with the Casey+24 candidates around the median">
+<img src="/figures/cosmosweb.png" class="fig" style="width: 95%" alt="F150W and F444W predictions over COSMOS-Web, with the Casey+24 candidates around the median">
 
 - Casey+24 candidates at $z \approx 9$–$14$ cluster around the **median**: all ≥ 1.0 dex below +3σ
 - Only the most extreme SFH (a slow double power law) lifts the brightest to +3σ
