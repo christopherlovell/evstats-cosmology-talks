@@ -247,3 +247,13 @@
 .discuss .half { display: flex; flex-direction: column; justify-content: center; padding: 0 1.2rem; }
 .discuss .half + .half { border-top: 1px solid #ddd; }
 .discuss h2 { color: #444; font-size: 1.6rem; font-weight: 600; line-height: 1.25; margin: 0.3rem 0 0; }
+
+/* JWST render under the timeline */
+.jwst-pic { display: flex; flex-direction: column; align-items: center; margin-top: 0.6rem; }
+.jwst-pic img { height: 10rem; }
+
+/* Euclid and Roman renders under "Where next?" */
+.scopes { display: flex; justify-content: center; gap: 1.2rem; }
+.scopes figure { margin: 0; display: flex; flex-direction: column; align-items: center; }
+.scopes img { width: 14rem; height: 8.75rem; object-fit: cover; border-radius: 6px; }
+.scopes figcaption { font-size: 0.8rem; font-weight: 600; color: #666; margin-top: 0.3rem; }

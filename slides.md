@@ -344,6 +344,8 @@ Ultramassive passive galaxies at $3 < z < 5$ <span class="ref">Carnall+23, 24; G
 
 </div></div>
 
+<div class="jwst-pic"><img src="/img/jwst.png" alt="the James Webb Space Telescope"><div class="credit">Image: NASA</div></div>
+
 <!--
 - Labbe+23 (Nature 616, 266): ID 38094 at z = 7.48, log M* = 10.89 in their catalogue, "as high as ~1e11".
 - Boylan-Kolchin 23 (Nat. Astron. 7, 731): eps(z~9) = 0.99, eps(z~7.5) = 0.84; consistency within the errors needs eps >= 0.57, against typical 0.1-0.3.
@@ -672,7 +674,10 @@ Only **photometric** candidates reach the tail; both **spectroscopic** galaxies 
 
 # Are the implied star formation rates physical?
 
+<div class="relative">
 <img src="/figures/evs_accretion.png" class="fig" style="width: 92%" alt="SFRs of the +3 sigma galaxy for each SFH form against the baryon accretion rate of the most massive halo">
+<div class="absolute" style="top: 2.5%; right: 7%; width: 34%"><HaloAccretion /></div>
+</div>
 
 <div class="takeaway">
 
@@ -715,7 +720,7 @@ CHRISTIAN to talk through.
 
 # Where next?
 
-<div class="flex items-center" style="height: 82%">
+<div class="flex items-center" style="height: 60%">
 <div class="next-box">
 
 - **Redshift PDFs** marginalise the probability to exceed over $p(z)$
@@ -725,6 +730,12 @@ CHRISTIAN to talk through.
 
 </div>
 </div>
+
+<div class="scopes">
+<figure><img src="/img/euclid.jpg" alt="the Euclid spacecraft"><figcaption>Euclid</figcaption></figure>
+<figure><img src="/img/roman.jpg" alt="the Nancy Grace Roman Space Telescope"><figcaption>Roman</figcaption></figure>
+</div>
+<div class="credit text-center">Euclid: ESA/ATG medialab (CC BY-SA 3.0 IGO) · Roman: NASA</div>
 
 <!--
 DRAFT: edit to your actual plans.
