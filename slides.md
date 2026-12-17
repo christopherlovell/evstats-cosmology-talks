@@ -231,7 +231,7 @@ clicks: 2
 
 # "Too massive" galaxy clusters
 
-<div class="small op75 mb-3">EVS in astronomy goes back to brightest cluster galaxies as standard candles <span class="ref">Scott 57; Bhavsar & Barrow 85</span>; in cosmology, to the most massive clusters, the largest voids <span class="ref">Chongchitnan 15</span> and now galaxies <span class="ref">Lovell+23; Heather+24</span></div>
+<div class="small op75 mb-3">EVS in astronomy goes back to brightest cluster galaxies as standard candles <span class="ref">Scott 57; Bhavsar & Barrow 85</span>; in cosmology, to the most massive clusters, the largest voids <span class="ref">Chongchitnan 15</span> and now galaxies <span class="ref">Lovell+23</span></div>
 
 <div class="relative">
 <div class="grid gap-4 items-start" style="grid-template-columns: 16.5rem 1fr">
@@ -583,7 +583,6 @@ Only the **star formation history** moves the prediction by more than 1σ (about
 <img src="/figures/cosmosweb.png" class="fig" style="width: 86%" alt="F150W and F444W predictions over COSMOS-Web, with the Casey+24 candidates around the median">
 
 - Casey+24 candidates at $z \approx 9$–$14$ cluster around the **median**: all ≥ 1.0 dex below +3σ
-- Their redshifts are **photometric** (bars), but here that hardly matters: $\Delta z \approx 1$ moves a candidate by < 1σ, and a lower $z$ only makes it less remarkable
 - Only the most extreme SFH (a slow double power law) lifts the brightest to +3σ
 
 <!--
