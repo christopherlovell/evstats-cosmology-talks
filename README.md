@@ -13,6 +13,7 @@ Figures are redrawn as square-friendly single panels from the paper scripts
 (`~/code/evstats/example/observables`):
 
     ~/venvs/synth/bin/python tools/make_figs.py [name ...]
+    ~/venvs/synth/bin/python tools/make_anim.py   # the redshifting-spectrum video on the SFH slide
 
 Third-party material is credited on the slides: Harrison & Coles 2012 Fig. 1 (arXiv:1111.1184),
 Jespersen+25a Fig. 1 (arXiv:2403.00050), the El Gordo

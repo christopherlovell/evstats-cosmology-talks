@@ -13,7 +13,8 @@
 #   Part 2, the details (~35 min)
 #     background: EVS, 2010s clusters (with a line on earlier EVS uses),
 #       JWST, Lovell+23, the SED-fitting catch, forward vs inverse
-#     the new work: method, SFHs and their spectra, systematics,
+#     the new work: method, the redshifting-spectrum video, SFHs and their
+#       spectra, systematics,
 #       COSMOS-Web, z > 13 searches, wrong redshifts, SFR plausibility
 #     cosmic variance (Jespersen+25a Fig. 1, for Christian), next steps,
 #       summary
@@ -504,6 +505,22 @@ No dust · maximal nebular emission (no escaping ionising photons) · no cluster
 - Ignoring clustering lowers the predicted maximum (Jespersen+25a), so ignoring it is conservative.
 - The emission model only shifts the distribution; the halo mass function and f_star set its shape and width.
 - Step 4 is an assumption: one SFH shape and emission model (theta) per redshift, applied to every galaxy, so light per unit mass is the same for all of them. Galaxy-to-galaxy scatter in the SFH (burstiness, App. C) relaxes it, and raises the prediction by <= 0.1 dex.
+-->
+
+---
+
+<div class="eyebrow">This work</div>
+
+# Redshifting the brightest galaxy
+
+<SlideVideo src="/figures/spectrum_z.mp4" poster="/figures/spectrum_z.png" style="width: 100%"
+  aria-label="the fiducial spectrum of the brightest galaxy redshifting through F150W and F444W, with each band's flux tracking its EVS contours" />
+
+<!--
+- Plays from the start on arriving at the slide, once (~12 s); made by tools/make_anim.py.
+- Top: the fiducial exponential spectrum per unit mass, scaled by the EVS stellar mass percentiles for COSMOS-Web (shading = 1, 2, 3 sigma), observed from z = 3 to 17. The dots are its flux in F150W (blue) and F444W (red), which run along the median contours below.
+- H-alpha is in F444W at z ~ 4.9-6.6, [OIII] 5007 at z ~ 6.8-9, [OII] at z ~ 9.4-12.4: these are the steps in the F444W curves. The Lyman break enters F150W at z ~ 10 and clears it at z ~ 12.7.
+- The same scaling is step 4 of the last slide: the shape is fixed at each z, the mass sets the normalisation.
 -->
 
 ---
