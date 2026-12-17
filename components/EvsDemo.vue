@@ -12,7 +12,8 @@ const NLAB = ['10', '10³', '10⁵', '10⁷']
 const COL = ['#9ecae1', '#6baed6', '#2f7fc1', '#08306b']
 
 const W = 1000, L = 70, R = 20
-const TOP = { y0: 20, h: 170 }, BOT = { y0: 250, h: 230 }
+const TOP = { y0: 20, h: 245 }, BOT = { y0: 325, h: 230 }
+const H = BOT.y0 + BOT.h + 70
 const X0 = 9, X1 = 15.6, n = 500
 const xs = Array.from({ length: n }, (_, i) => X0 + ((X1 - X0) * i) / (n - 1))
 const dx = xs[1] - xs[0]
@@ -43,17 +44,23 @@ const shown = computed(() => NS.map((_, k) => k <= props.step))
 </script>
 
 <template>
-  <svg :viewBox="`0 0 ${W} 540`" class="evs" role="img"
+  <svg :viewBox="`0 0 ${W} ${H}`" class="evs" role="img"
        aria-label="parent distribution and the distribution of its maximum for N = 10 to 10 million draws">
     <!-- parent distribution -->
     <path :d="parentFill" class="parent-fill" />
     <path :d="parent" class="parent" />
-    <text :x="W - R - 10" :y="TOP.y0 + 26" class="lab" text-anchor="end">parent distribution f(m), log scale</text>
+    <text :x="L + 14" :y="TOP.y0 + TOP.h - 16" class="lab on-fill">parent f(m), log scale</text>
     <g v-for="(m, k) in medians" :key="'m' + k" :class="['fade', { on: shown[k] }]">
       <line :x1="px(m)" :x2="px(m)" :y1="pyTop(f[xs.indexOf(m)]) - 4" :y2="BOT.y0 + BOT.h" class="guide" :style="{ stroke: COL[k] }" />
       <circle :cx="px(m)" :cy="pyTop(f[xs.indexOf(m)])" r="7" :style="{ fill: COL[k] }" />
     </g>
     <line :x1="L" :x2="W - R" :y1="TOP.y0 + TOP.h" :y2="TOP.y0 + TOP.h" class="axis" />
+    <!-- the parent is the halo mass function, which theory predicts well -->
+    <g class="hmf-box">
+      <rect :x="W - R - 345" :y="TOP.y0 + 4" width="340" height="78" rx="12" />
+      <text :x="W - R - 175" :y="TOP.y0 + 37" class="hb1">Halo mass function</text>
+      <text :x="W - R - 175" :y="TOP.y0 + 68" class="hb2">predicted accurately by theory</text>
+    </g>
 
     <!-- PDF of the maximum -->
     <g v-for="(d, k) in curves" :key="'c' + k" :class="['fade', { on: shown[k] }]">
@@ -82,6 +89,11 @@ const shown = computed(() => NS.map((_, k) => k <= props.step))
 .nlab { font-size: 28px; font-weight: 700; paint-order: stroke; stroke: #fff; stroke-width: 8px; }
 .tick { font-size: 26px; fill: #444; text-anchor: middle; }
 .xlab { font-size: 28px; fill: #444; text-anchor: middle; }
+.lab.on-fill { stroke: #eee; }
+.hmf-box rect { fill: #ddefdb; }
+.hmf-box text { text-anchor: middle; fill: #2f5d34; }
+.hb1 { font-size: 27px; font-weight: 700; }
+.hb2 { font-size: 24px; }
 .fade { opacity: 0; transition: opacity 0.6s ease; }
 .fade.on { opacity: 1; }
 </style>

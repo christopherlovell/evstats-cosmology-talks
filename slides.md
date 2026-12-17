@@ -11,11 +11,12 @@
 #     The opening and the final sentence are spoken, with no slides: draft
 #     wording is in the notes of the title and second result-2 slides.
 #   Part 2, the details (~35 min)
-#     background: EVS, brightest cluster galaxies, 2010s clusters,
+#     background: EVS, 2010s clusters (with a line on earlier EVS uses),
 #       JWST, Lovell+23, the SED-fitting catch, forward vs inverse
 #     the new work: method, SFHs and their spectra, systematics,
 #       COSMOS-Web, z > 13 searches, wrong redshifts, SFR plausibility
-#     next steps (a draft to edit), summary
+#     cosmic variance as a limitation (Jespersen+25a Fig. 1, for Christian),
+#       next steps (a draft to edit), summary
 #   Bonus: backups (SPS / IMF / Z, burstiness, HMF), the
 #     paper's multi-panel figures, to eyeball (add `hide: true` to drop any),
 #     then the bonus question on under-appreciated work (last slide).
@@ -189,7 +190,7 @@ layout: section
 # The details
 
 <ul class="sec-list">
-<li>Background: extreme value statistics, from cluster galaxies to JWST</li>
+<li>Background: extreme value statistics, from galaxy clusters to JWST</li>
 <li>Why compare in observational space?</li>
 <li>Forward-modelling the brightest galaxy in a survey</li>
 <li>Comparison with JWST, and next steps</li>
@@ -223,52 +224,16 @@ $$
 -->
 
 ---
-
-<div class="eyebrow">Background · early uses</div>
-
-# Is the brightest galaxy in a cluster just the tail?
-
-<div class="box-blue mb-4" style="font-size: 0.92rem">
-
-Brightest cluster galaxies were used as **standard candles**. Are they simply the brightest of $N$ draws from the cluster's luminosity function, or a **special** population?
-
-</div>
-
-<div class="trow"><div class="yr">1957</div><div class="txt">
-
-**Scott**: richer clusters reach further into the tail, so their brightest galaxy is brighter. Distant clusters are found only if rich, which biases distances: the **Scott effect**
-
-</div></div>
-<div class="trow"><div class="yr">1977</div><div class="txt">
-
-**Tremaine & Richstone**: brightest cluster galaxies are too uniform in luminosity to be just the brightest draw
-
-</div></div>
-<div class="trow"><div class="yr">1985</div><div class="txt">
-
-**Bhavsar & Barrow**: extreme value theory for first-ranked galaxies; later, two populations fit better than one <span class="ref">Bernstein & Bhavsar 01</span>
-
-</div></div>
-
-<div class="takeaway mt-5">
-
-EVS tells you **when** an extreme object is not just the tail of its population, and the answer depends on **how many draws** you took
-
-</div>
-
-<!--
-- Scott 1957, AJ 62, 248; Tremaine & Richstone 1977, ApJ 212, 311; Bhavsar & Barrow 1985, MNRAS 213, 857; Bernstein & Bhavsar 2001, MNRAS 322, 625.
-- The same two questions come back for clusters and for JWST: is the extreme object consistent with the tail, given how much volume was searched?
--->
-
----
-clicks: 1
+clicks: 2
 ---
 
 <div class="eyebrow">Background · 2010s</div>
 
 # "Too massive" galaxy clusters
 
+<div class="small op75 mb-3">EVS in astronomy goes back to brightest cluster galaxies as standard candles <span class="ref">Scott 57; Bhavsar & Barrow 85</span>; in cosmology, to the most massive clusters, the largest voids <span class="ref">Chongchitnan 15</span> and now galaxies <span class="ref">Lovell+23; Heather+24</span></div>
+
+<div class="relative">
 <div class="grid gap-4 items-start" style="grid-template-columns: 16.5rem 1fr">
 <div>
 <img src="/img/el_gordo.jpg" class="w-full rounded-lg" alt="El Gordo: X-ray emission in blue over optical and infrared galaxies">
@@ -278,6 +243,14 @@ clicks: 1
 <div class="card"><div class="name">ACT-CL J0102−4915, "El Gordo"</div><div class="num">z = 0.87 · M₂₀₀ ≈ 2 × 10¹⁵ M☉</div><span class="ref">Menanteau+12</span></div>
 <div class="card"><div class="name">SPT-CL J2106−5844</div><div class="num">z = 1.13 · M₂₀₀ ≈ 1.3 × 10¹⁵ M☉</div>most massive known at z > 1 <span class="ref">Foley+11</span></div>
 <div class="card"><div class="name">XMMU J2235.3−2557</div><div class="num">z = 1.39 · M₂₀₀ ≈ 7 × 10¹⁴ M☉</div>"surprisingly massive" <span class="ref">Jee+09</span></div>
+</div>
+</div>
+<div :class="['swap absolute inset-0 bg-white flex items-center gap-4', $clicks >= 2 ? 'opacity-100' : 'opacity-0']">
+<img src="/figures/harrison_coles12_fig1.png" class="h-full w-auto" alt="Harrison and Coles 2012 Fig. 1: extreme value contours of the most massive cluster against redshift for LCDM, with the observed extreme clusters inside them">
+<div class="text-[0.9rem] leading-snug">
+<div class="eyebrow">Harrison & Coles 2012, Fig. 1</div>
+EVS contours for the most massive cluster in the <b>whole sky</b> (ΛCDM), with the "extreme" clusters, El Gordo, SPT J2106 and XMMU J2235 among them. <b>None</b> lies above the 99% contour.
+</div>
 </div>
 </div>
 
@@ -290,7 +263,7 @@ Each looked improbable in ΛCDM: claims of tension, or of primordial **non-Gauss
 <div v-click="1" class="box-green mt-3" style="font-size: 0.9rem">
 <div class="eyebrow">Extreme value statistics: none in significant tension (all &lt; 2<span class="normal-case">σ</span>)</div>
 
-- Ask about the most extreme cluster in the **whole survey** (or sky), not in a volume chosen *a posteriori* around it
+- Over the **whole survey** (or sky), no significant tension
 - Correct for **Eddington bias**: errors in the mass alongside a steep mass function means objects scatter to higher masses
 - **Mass calibration** errors can bias the inferred masses
 
@@ -298,6 +271,8 @@ Each looked improbable in ΛCDM: claims of tension, or of primordial **non-Gauss
 </div>
 
 <!--
+- [click 2] Harrison & Coles 2012 (MNRAS 421, L19), Fig. 1: 66/95/99% EVS contours and the modal most massive cluster against z, for f_sky = 1 (the conservative and, they argue, correct choice, since testing only regions where something unusual was already seen is an a-posteriori selection). All the observed "extreme" clusters (A2163, A370, RXJ1347, ACT J0102, PLCK G266, SPT J2106, SPT J0546, XMMU J2235, XMMU J0044) sit inside the 99% contour.
+- History: Scott 1957 (AJ 62, 248), the "Scott effect" for brightest cluster galaxies as distance indicators; Tremaine & Richstone 1977 (too uniform to be just the brightest draw); Bhavsar & Barrow 1985 (MNRAS 213, 857), the first extreme value treatment; Bernstein & Bhavsar 2001 (two populations fit better). Voids: Chongchitnan 2015 (JCAP). High-z galaxies: Lovell+23; Heather+24.
 - Masses: Jee+09 M200 = (7.3 +- 1.3)e14 (z ~ 1.4; spectroscopic 1.39); Foley+11 M200 = (1.27 +- 0.21)e15; Menanteau+12 M200a = (2.16 +- 0.32)e15 / h70.
 - Hoyle, Jimenez & Verde 11: 14 clusters at z > 1, f_NL > 123 marginalised.
 - [click] Harrison & Coles 2011, 2012 (Ian, a co-author on this paper) gave the exact EVS of the halo mass function; Hotchkiss 11 showed the "at least one above (M, z)" measure is biased towards tension; Harrison & Hotchkiss 13: all < 2 sigma.
@@ -335,9 +310,19 @@ First NIRCam images: bright candidates at $z \approx 10$–$17$ within weeks <sp
 Masses revised down <span class="ref">Desprez+24; Wang+24</span>; interlopers: CEERS-93316, photo-$z \approx 16.4$ → $z_{\rm spec} = 4.91$ <span class="ref">Arrabal Haro+23</span>
 
 </div></div>
+<div class="trow"><div class="yr us">2024–25</div><div class="txt">
+
+More EVS tests: ultramassive quiescent galaxies at $3 < z < 5$ need extreme formation physics, but no conflict with ΛCDM <span class="ref">Carnall+24</span>; cosmic variance and environment ease the tension further <span class="ref">Jespersen+25a,b</span>
+
+</div></div>
 <div class="trow"><div class="yr jw">2024–26</div><div class="txt">
 
-Spectroscopic $z \approx 14$: JADES-GS-z14-0, -1 <span class="ref">Carniani+24</span>; MoM-z14 <span class="ref">Naidu+26</span>. Photometric candidates out to $z \approx 25$ <span class="ref">Pérez-González+25; Castellano+25</span>
+<span class="mk">●</span> **Spectroscopic** $z \approx 14$: JADES-GS-z14-0, -1 <span class="ref">Carniani+24</span>; MoM-z14 <span class="ref">Naidu+26</span>
+
+</div></div>
+<div class="trow"><div class="yr jw">2025</div><div class="txt">
+
+<span class="mk">○</span> **Photometric** candidates at $z \gtrsim 16$, out to $z \approx 25$ <span class="ref">Pérez-González+25; Castellano+25</span>
 
 </div></div>
 
@@ -346,6 +331,9 @@ Spectroscopic $z \approx 14$: JADES-GS-z14-0, -1 <span class="ref">Carniani+24</
 - Boylan-Kolchin 23 (Nat. Astron. 7, 731): eps(z~9) = 0.99, eps(z~7.5) = 0.84; consistency within the errors needs eps >= 0.57, against typical 0.1-0.3.
 - Arrabal Haro+23 (Nature 622, 707): CEERS-93316 at z_spec = 4.912; dust plus strong lines mimicked a z ~ 16 break.
 - Carniani+24: GS-z14-0 at z = 14.32 (14.18 from ALMA [OIII]), GS-z14-1 at 13.90. MoM-z14 at z = 14.44.
+- Carnall+24 (EXCELS, MNRAS 534, 325; arXiv:2405.02242): EVS applied to ultramassive quiescent galaxies at 3 < z < 5 (with SFH reconstructions of their earlier assembly): unlikely in their area, implying extreme galaxy formation physics in the first billion years, but no conflict with LCDM.
+- Jespersen+25a (ApJ 982, 23): cosmic variance broadens the EVS and lowers its median for small fields (slide on limitations). Jespersen, Carnall & Lovell 25b (ApJ 988, L19; arXiv:2507.05340): conditioning the EVS on each galaxy's environment, the quiescent galaxies are much less of a tension.
+- Spectroscopic (filled) vs photometric (open) markers match the plots in Results 1 and 2.
 -->
 
 ---
@@ -450,13 +438,13 @@ clicks: 4
 <div class="steps">
 <div class="step"><div class="n">1</div><div class="what">
 
-**Most massive halo** in the survey: the EVS of the halo mass function, for the survey's area, in each $\Delta z = 0.2$ shell
+**Most massive halo** in the survey: the EVS of the halo mass function, for the survey's area
 
 </div></div>
 <div class="step-arrow">▼</div>
 <div class="step"><div class="n">2</div><div class="what">
 
-**Stellar mass** $M_\star = f_{\rm b} f_\star M_{\rm h}$, with $\ln f_\star \sim \mathcal{N}(-2, 1)$: a median $f_{\rm b} f_\star \approx 2\%$, and $f_\star = 1$ as a hard ceiling
+**Stellar mass** $M_\star = f_{\rm b} f_\star M_{\rm h}$: a median $f_{\rm b} f_\star \approx 2\%$, and $f_\star = 1$ as a hard ceiling
 
 </div></div>
 <div class="step-arrow">▼</div>
@@ -468,13 +456,13 @@ clicks: 4
 <div class="step-arrow">▼</div>
 <div class="step"><div class="n">4</div><div class="what">
 
-**Flux** $F_\nu = M_\star\, \mathcal{F}_\nu(z;\theta)$ is **linear** in $M_\star$, so the mass percentiles map straight onto flux
+**Flux** $F_\nu = M_\star\, \mathcal{F}_\nu(z;\theta)$: we **assume** every galaxy at a given $z$ has the same light per unit mass, so flux is linear in $M_\star$ and the mass percentiles map straight onto flux
 
 </div></div>
 </div>
 
 <div class="box-grey mt-4">
-<div class="eyebrow">Conservative: each choice raises the predicted flux</div>
+<div class="eyebrow">Conservative assumptions</div>
 No dust · maximal nebular emission (no escaping ionising photons) · no clustering
 </div>
 
@@ -484,6 +472,7 @@ No dust · maximal nebular emission (no escaping ionising photons) · no cluster
 - Fiducial: exponentially rising SFH, BPASS v2.2.1 binaries, Chabrier IMF 0.1-300 Msun, Z = 0.01, cloudy c23.01, f_esc = 0, Madau IGM.
 - Ignoring clustering lowers the predicted maximum (Jespersen+25a), so ignoring it is conservative.
 - The emission model only shifts the distribution; the halo mass function and f_star set its shape and width.
+- Step 4 is an assumption: one SFH shape and emission model (theta) per redshift, applied to every galaxy, so light per unit mass is the same for all of them. Galaxy-to-galaxy scatter in the SFH (burstiness, App. C) relaxes it, and raises the prediction by <= 0.1 dex.
 -->
 
 ---
@@ -541,31 +530,27 @@ The median brightest-galaxy flux for each form (lines), over its parameter range
 
 # The systematic budget
 
-<div class="budget mt-3">
-<div class="row"><div class="lab">Star formation history<small>form, by z ≈ 18</small></div><div class="track"><div class="bar sfh" style="width: 31.7%"></div><span class="val">0.9</span></div></div>
-<div class="row"><div class="lab">Metallicity<small>Z = 10⁻⁴ to 0.04</small></div><div class="track"><div class="bar" style="width: 10.6%"></div><span class="val">~0.3</span></div></div>
-<div class="row"><div class="lab">Nebular emission<small>on or off</small></div><div class="track"><div class="bar" style="width: 9.2%"></div><span class="val">0.26</span></div></div>
-<div class="row"><div class="lab">Initial mass function<small>Salpeter vs Chabrier, Kroupa</small></div><div class="track"><div class="bar" style="width: 7.0%"></div><span class="val">0.20</span></div></div>
-<div class="row"><div class="lab">Stellar populations<small>BPASS, BC03, FSPS</small></div><div class="track"><div class="bar" style="width: 5.3%"></div><span class="val">0.15</span></div></div>
-<div class="row"><div class="lab">Burstiness<small>damped random walk</small></div><div class="track"><div class="bar" style="width: 3.5%"></div><span class="val">0.1</span></div></div>
+<div class="budget2 mt-4">
+<div class="evs-bg" aria-hidden="true">
+  <div class="s3" style="width: 89.2%"></div><div class="s2" style="width: 63.1%"></div><div class="s1" style="width: 33.8%"></div>
+  <span class="sl" style="left: 33.8%">1σ</span><span class="sl" style="left: 63.1%">2σ</span><span class="sl" style="left: 89.2%">3σ</span>
+</div>
+<div class="row"><div class="lab">Star formation history<small>form, by z ≈ 18</small></div><div class="track"><div class="bar sfh" style="width: 69.2%"></div><span class="val">0.9</span></div></div>
+<div class="row"><div class="lab">Metallicity<small>Z = 10⁻⁴ to 0.04</small></div><div class="track"><div class="bar" style="width: 23.1%"></div><span class="val">~0.3</span></div></div>
+<div class="row"><div class="lab">Nebular emission<small>on or off</small></div><div class="track"><div class="bar" style="width: 20.0%"></div><span class="val">0.26</span></div></div>
+<div class="row"><div class="lab">Initial mass function<small>Salpeter vs Chabrier, Kroupa</small></div><div class="track"><div class="bar" style="width: 15.4%"></div><span class="val">0.20</span></div></div>
+<div class="row"><div class="lab">Stellar populations<small>BPASS, BC03, FSPS</small></div><div class="track"><div class="bar" style="width: 11.5%"></div><span class="val">0.15</span></div></div>
+<div class="row"><div class="lab">Burstiness<small>damped random walk</small></div><div class="track"><div class="bar" style="width: 7.7%"></div><span class="val">0.1</span></div></div>
 <div class="rule"></div>
-<div class="row"><div class="lab">Width of the EVS itself<small>±3σ, COSMOS-Web</small></div><div class="track"><div class="bar ref" style="width: 88.0%"></div><span class="val">2.5</span></div></div>
+<div class="row"><div class="lab"><b>Combined</b><small>in quadrature, approximate</small></div><div class="track"><div class="bar comb" style="width: 78.5%"></div><span class="val">≈ 1.0</span></div></div>
+<div class="row axis"><div></div><div class="ticks"><span style="left: 0.0%">0</span><span style="left: 38.5%">0.5</span><span style="left: 76.9%">1</span><span class="unit">dex</span></div></div>
 </div>
 
-<div class="caption" style="text-align: right">dex, in the predicted flux of the brightest galaxy</div>
+<div class="caption" style="text-align: right">Bars: shift in the predicted flux. Shading: the EVS itself, from its median to +1, 2 and 3σ (COSMOS-Web)</div>
 
 <div class="takeaway mt-3">
 
-Get the **star formation history** right; everything else is ≲ 0.3 dex, and all of it is smaller than the width of the extreme value distribution itself.
-
-</div>
-
-<div v-click="1" class="box-blue mt-3">
-<div class="eyebrow">So why do SED-fit masses move by ~1.5 dex with the SPS model?</div>
-
-- **Here** only the SPS model changes, with the SFH, IMF and metallicity held fixed: the models agree on the light from a given population to ≲ 0.15 dex
-- **In SED fitting** a new SPS model also moves the best-fitting age, SFH, dust and nebular emission. With a few rest-UV bands, young stars outshine old ones and mass is degenerate with age, so the mass can swing by ~10×
-- In the forward model that freedom is **explicit**: it is the SFH row
+Only the **star formation history** moves the prediction by more than 1σ (about 2σ); each other choice is ≲ 0.3 dex, under 1σ. Combined, ≈ 1 dex: between 2 and 3σ.
 
 </div>
 
@@ -574,7 +559,8 @@ Get the **star formation history** right; everything else is ≲ 0.3 dex, and al
 - SFH: ~0.9 dex by z ~ 18; 0.7-1.2 dex by band over the COSMOS-Web redshifts.
 - Metallicity 1e-4 to 0.04: +0.13 and -0.21 dex at z ~ 10-18. Nebular: up to +0.26 dex. IMF: Salpeter ~0.2 dex below Chabrier and Kroupa. SPS: <= 0.15 dex (BPASS brightest at z >= 5).
 - Burstiness: <= 0.1 dex for the fiducial (0.24 dex, 50 Myr; Caplar & Tacchella 19); the brightest galaxy is then typically in the 2nd or 3rd most massive halo.
-- [click] The SPS row holds the SFH fixed. SED fitting can't: change the SPS model and the fit re-chooses the age, SFH, dust and nebular contribution. With rest-UV-only photometry the mass-to-light ratio is set by the age of the population, which the UV barely constrains (outshining), so the mass moves along that degeneracy by far more than the light per unit mass changes. That freedom is what the forward model exposes as the SFH systematic.
+- Shading: the upper side of the EVS for COSMOS-Web is 0.44 / 0.82 / 1.16 dex from the median to +1 / 2 / 3 sigma, the same in every band and at every z (its width is set by the halo mass function and the f_star distribution; the emission model only shifts it). So a 0.9 dex SFH systematic is ~2 sigma; the quadrature sum, sqrt(0.9^2 + 0.3^2 + 0.26^2 + 0.2^2 + 0.15^2 + 0.1^2) = 1.02 dex, is ~2.5 sigma. Approximate: these are ranges, not Gaussian errors, and nebular emission and burstiness only push upwards.
+- If asked why SED-fit masses move by ~1.5 dex with the SPS model (slide 11): the SPS row holds the SFH fixed. SED fitting can't: change the SPS model and the fit re-chooses the age, SFH, dust and nebular contribution. With rest-UV-only photometry the mass-to-light ratio is set by the age of the population, which the UV barely constrains (outshining), so the mass moves along that degeneracy by far more than the light per unit mass changes. That freedom is what the forward model exposes as the SFH systematic.
 -->
 
 ---
@@ -670,6 +656,30 @@ At $z > 6$ the +3σ galaxy forms stars more slowly than baryons can **accrete** 
 - 40 arcmin^2 field; SFRs averaged over 100 Myr; accretion rates from Yung+24.
 - The limit is an efficiency of one: every accreted baryon forms stars immediately, above the <~0.2 usually inferred and above feedback-free starbursts.
 - Exceeded only at low z: fiducial exponential at 2.1 < z < 3.9; the fastest exponential and the double power law up to z ~ 6.5 and 6.7. The lognormal never.
+-->
+
+---
+
+<div class="eyebrow">Limitations · cosmic variance</div>
+
+# Galaxies cluster: one field is not the average field
+
+<img src="/figures/jespersen25_fig1.png" class="fig" style="width: 83%" alt="Jespersen+25a Fig. 1: simulated JWST fields under high and low cosmic variance and Poisson sampling, their galaxy counts, and the distribution of the most massive galaxy in a single field">
+<div class="credit text-right">Jespersen+25a (arXiv:2403.00050), Fig. 1</div>
+
+- Our EVS treats haloes as **independent** draws; with clustering, small deep fields at $z \gtrsim 10$ are mostly empty, with a few overdense
+- The most-massive distribution **broadens** and grows a **low-mass tail**: for a single JWST pointing the median drops by over 1 dex at $z > 5$
+- Ignoring it is **conservative** for our limits; conditioning on a field's overdensity can shift a candidate's significance <span class="ref">Jespersen+25b</span>
+
+<!--
+CHRISTIAN to talk through.
+- The figure (Jespersen+25a, Fig. 1): 100 simulated fields, galaxies above 1e8 Msun, for sigma_CV = 4, 0.2 and 0 (Poisson only); the first two are realistic at z >= 10 for deep JWST surveys.
+- Top row: high cosmic variance means most fields are nearly empty and a few are very overdense; low and Poisson look uniform.
+- Middle row: counts per field go from Poisson-like to a highly skewed gamma distribution, with a pile-up at zero.
+- Bottom row: the distribution of the most massive galaxy in a single field becomes much wider and switches from a positive (high-mass) to a negative (low-mass) skew; mean and median both drop and swap places.
+- Consequences for this paper: we ignore clustering, which lowers the predicted maximum, so our limits are conservative. Cosmic variance is largest for a single contiguous field and is reduced when the same area is split across separate fields (contiguous geometry would be the liberal assumption).
+- Flip side: extreme objects sit preferentially in overdense, protocluster-like regions, so conditioning on the observed density of a candidate's field can substantially change its significance (Jespersen+25b).
+- Next step: carry this through to the flux predictions.
 -->
 
 ---

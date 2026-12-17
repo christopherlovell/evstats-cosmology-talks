@@ -14,6 +14,8 @@ Figures are redrawn as square-friendly single panels from the paper scripts
 
     ~/venvs/synth/bin/python tools/make_figs.py [name ...]
 
-Third-party material is credited on the slides: the El Gordo image (NASA/CXC et al.), NIRCam
+Third-party material is credited on the slides: Harrison & Coles 2012 Fig. 1 (arXiv:1111.1184),
+Jespersen+25a Fig. 1 (arXiv:2403.00050), the El Gordo
+image (NASA/CXC et al.), NIRCam
 cutouts (DAWN JWST Archive, `data/*.fits`), and the Castellano+25 P(z), digitised from their
 Fig. 3 with `tools/digitise_castellano_pz.py` (`data/castellano25_pz.csv`).

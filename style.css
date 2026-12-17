@@ -208,3 +208,28 @@
 
 /* spec-z / photo-z markers in tables, matching the filled / open plot symbols */
 .mk { color: crimson; font-size: 0.95em; }
+
+/* systematic budget over the EVS width (slide 16) */
+.budget2 { position: relative; font-size: 0.98rem; padding-top: 1px; }
+/* the first row's margin no longer collapses, so the shading starts a little above the first bar */
+.budget2 .evs-bg + .row { margin-top: 0.7rem; }
+.budget2 .row { display: grid; grid-template-columns: 13rem 1fr; align-items: center; gap: 0.8rem; margin: 1.2rem 0; position: relative; z-index: 1; }
+.budget2 .lab { text-align: right; color: #444; line-height: 1.2; }
+.budget2 .lab small { display: block; color: #888; font-size: 0.78rem; }
+.budget2 .track { height: 1.75rem; display: flex; align-items: center; gap: 0.45rem; }
+.budget2 .bar { height: 100%; border-radius: 3px; background: #6a9bd8; }
+.budget2 .bar.sfh { background: var(--c-accent); }
+.budget2 .bar.comb { background: #333; }
+.budget2 .val { font-weight: 700; color: #222; }
+.budget2 .rule { border-top: 1.5px dashed #999; margin: 1.1rem 0 0.9rem 13.8rem; position: relative; z-index: 1; }
+.budget2 .evs-bg { position: absolute; left: 13.8rem; right: 0; top: -1.3rem; bottom: 1.6rem; z-index: 0; }
+.budget2 .evs-bg > div { position: absolute; left: 0; top: 1.3rem; bottom: 0; }
+/* the EVS band greens (Greens 0.25 / 0.45 / 0.7), each mixed halfway with white */
+.budget2 .s1 { background: #e3f4e0; }
+.budget2 .s2 { background: #c3e6c2; }
+.budget2 .s3 { background: #97cba7; }
+.budget2 .sl { position: absolute; top: 0; transform: translateX(-110%); font-size: 0.8rem; font-weight: 700; color: #2f6b3a; }
+.budget2 .axis { margin-top: 0.2rem; }
+.budget2 .ticks { position: relative; height: 1.1rem; border-top: 1px solid #888; font-size: 0.75rem; color: #666; }
+.budget2 .ticks span { position: absolute; top: 0.1rem; transform: translateX(-50%); }
+.budget2 .ticks .unit { right: 0; left: auto; transform: none; }
