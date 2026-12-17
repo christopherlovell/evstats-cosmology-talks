@@ -533,17 +533,8 @@ clicks: 1
 
 <img src="/figures/sfh_shapes.png" class="fig" alt="exponentially rising, lognormal and double power law star formation histories for a galaxy observed at z = 9">
 
-<div class="relative mt-2">
-<div :class="['swap', $clicks >= 1 ? 'opacity-0' : 'opacity-100']">
-
-- Each normalised to the stellar mass formed by the time of observation, and truncated at the age of the Universe
-- Fiducial: **exponentially rising**, doubling every ~70 Myr ($\tau = 0.1$ Gyr), like the rising histories inferred at $z \sim 3$–$8$
-- Each form varied over a range: lognormal width, power-law slopes, and $\tau$ from 0.03 to 1 Gyr
-
-</div>
-<img src="/figures/sfh_spectra.png" :class="['fig swap absolute top-0 left-0', $clicks >= 1 ? 'opacity-100' : 'opacity-0']"
+<img src="/figures/sfh_spectra.png" :class="['fig swap mt-2', $clicks >= 1 ? 'opacity-100' : 'opacity-0']"
      alt="rest-frame spectra per unit mass of the three fiducial SFHs, with the NIRCam bands at z = 9">
-</div>
 
 <!--
 - Lognormal: tau = 0.4, peak ~50 Myr before observation (0.25 bursty to 0.7 extended).
@@ -559,12 +550,6 @@ clicks: 1
 # The star formation history matters most
 
 <img src="/figures/sfh_flux.png" class="fig" alt="median brightest-galaxy flux in F444W for the three SFH forms, and the difference from the exponential">
-
-<div class="takeaway">
-
-The median brightest-galaxy flux for each form (lines), over its parameter range (shading). Against the double power law, which peaks ~100 Myr before observation, the rising exponential is **~0.9 dex** brighter by $z \approx 18$.
-
-</div>
 
 <!--
 - Older stars at fixed stellar mass = less UV light per unit mass, so an earlier peak means a fainter prediction.
@@ -595,12 +580,6 @@ The median brightest-galaxy flux for each form (lines), over its parameter range
 </div>
 
 <div class="caption" style="text-align: right">Bars: shift in the predicted flux. Shading: the EVS itself, from its median to +1, 2 and 3σ (COSMOS-Web)</div>
-
-<div class="takeaway mt-3">
-
-Only the **star formation history** moves the prediction by more than 1σ (about 2σ); each other choice is ≲ 0.3 dex, under 1σ. Combined, ≈ 1 dex: between 2 and 3σ.
-
-</div>
 
 <!--
 - Each varied one at a time around the fiducial, for the COSMOS-Web area.
