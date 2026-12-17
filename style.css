@@ -233,3 +233,11 @@
 .budget2 .ticks { position: relative; height: 1.1rem; border-top: 1px solid #888; font-size: 0.75rem; color: #666; }
 .budget2 .ticks span { position: absolute; top: 0.1rem; transform: translateX(-50%); }
 .budget2 .ticks .unit { right: 0; left: auto; transform: none; }
+
+/* next-steps list (Where next?): a narrower centred box, heading over description */
+.next-box { width: 78%; margin: 0 auto; background: var(--c-box-blue); border-radius: 14px; padding: 1.2rem 1.8rem; font-size: 1.1rem; }
+.next-box ul { list-style: none; padding: 0; margin: 0; }
+.next-box li { margin: 0; padding: 0.8rem 0; border-top: 1px solid rgba(68, 114, 196, 0.25); line-height: 1.35; color: #555; }
+.next-box li:first-child { border-top: none; padding-top: 0.2rem; }
+.next-box li:last-child { padding-bottom: 0.2rem; }
+.next-box li strong { display: block; color: #1c3d6e; margin-bottom: 0.15rem; }

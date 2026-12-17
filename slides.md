@@ -15,8 +15,8 @@
 #       JWST, Lovell+23, the SED-fitting catch, forward vs inverse
 #     the new work: method, SFHs and their spectra, systematics,
 #       COSMOS-Web, z > 13 searches, wrong redshifts, SFR plausibility
-#     next steps, ending on cosmic variance (Jespersen+25a Fig. 1, for
-#       Christian), summary
+#     cosmic variance (Jespersen+25a Fig. 1, for Christian), next steps,
+#       summary
 #   Bonus: backups (SPS / IMF / Z, burstiness, HMF), the
 #     paper's multi-panel figures, to eyeball (add `hide: true` to drop any),
 #     then the bonus question on under-appreciated work (last slide).
@@ -267,7 +267,7 @@ Each looked improbable in ΛCDM: claims of tension, or of primordial **non-Gauss
 - Correct for **Eddington bias**: errors in the mass alongside a steep mass function means objects scatter to higher masses
 - **Mass calibration** errors can bias the inferred masses
 
-<div class="ref mt-1" style="white-space: normal">Davis+11; Harrison & Coles 11, 12; Hotchkiss 11; Mortonson+11; Waizmann+12; Harrison & Hotchkiss 13</div>
+<div class="ref mt-1" style="white-space: normal">Davis+11; Harrison & Coles 11, 12; <b>Hotchkiss</b> 11; Mortonson+11; Waizmann+12; Harrison & <b>Hotchkiss</b> 13</div>
 </div>
 
 <!--
@@ -670,37 +670,48 @@ At $z > 6$ the +3σ galaxy forms stars more slowly than baryons can **accrete** 
 
 ---
 
-<div class="eyebrow">Next steps</div>
+<div class="eyebrow">Cosmic variance · Jespersen+25a,b</div>
 
-# Where next?
+# Galaxies cluster: one field is not the average field
 
-<div class="box-blue">
+<img src="/figures/jespersen25_fig1.png" class="fig" style="width: 83%" alt="Jespersen+25a Fig. 1: simulated JWST fields under high and low cosmic variance and Poisson sampling, their galaxy counts, and the distribution of the most massive galaxy in a single field">
+<div class="credit text-right">Jespersen+25a (arXiv:2403.00050), Fig. 1</div>
 
-- **Redshift PDFs**: marginalise the probability to exceed over $p(z)$
-- **Dust, AGN and bursty star formation**, beyond the conservative limits here
-- **Wide areas**: Euclid and Roman probe the bright end over much larger volumes
-- **Cosmic variance**: galaxies cluster, so small deep fields are mostly empty with a few overdense; the most-massive distribution broadens, and its median drops by over 1 dex for a single JWST pointing at $z > 5$ <span class="ref">Jespersen+25a</span>
-- **Environment**: ignoring clustering is conservative for our limits, but conditioning on a field's overdensity can shift a candidate's significance <span class="ref">Jespersen+25b</span>
-
-</div>
-
-<img src="/figures/jespersen25_fig1.png" class="fig mt-3" style="width: 71%" alt="Jespersen+25a Fig. 1: simulated JWST fields under high and low cosmic variance and Poisson sampling, their galaxy counts, and the distribution of the most massive galaxy in a single field">
-<div class="credit text-center">Jespersen+25a (arXiv:2403.00050), Fig. 1</div>
+- With clustering, small deep fields at $z \gtrsim 10$ are mostly **empty**, with a few **overdense**
+- The most-massive distribution **broadens** and grows a **low-mass tail**: for a single JWST pointing the median drops by over 1 dex at $z > 5$ <span class="ref">Jespersen+25a</span>
+- Conditioning on a field's **overdensity** can shift a candidate's significance <span class="ref">Jespersen+25b</span>
 
 <!--
-DRAFT: edit to your actual plans.
-- Cosmic variance lowers the median maximum mass by > 1 dex at z > 5 for a single JWST pointing (Jespersen+25a); conditioning on the field density (Jespersen+25b).
-- p(z): the offsets here use the published redshifts.
-
-Cosmic variance (last two items, and the figure):
 CHRISTIAN to talk through.
 - The figure (Jespersen+25a, Fig. 1): 100 simulated fields, galaxies above 1e8 Msun, for sigma_CV = 4, 0.2 and 0 (Poisson only); the first two are realistic at z >= 10 for deep JWST surveys.
 - Top row: high cosmic variance means most fields are nearly empty and a few are very overdense; low and Poisson look uniform.
 - Middle row: counts per field go from Poisson-like to a highly skewed gamma distribution, with a pile-up at zero.
 - Bottom row: the distribution of the most massive galaxy in a single field becomes much wider and switches from a positive (high-mass) to a negative (low-mass) skew; mean and median both drop and swap places.
-- Consequences for this paper: we ignore clustering, which lowers the predicted maximum, so our limits are conservative. Cosmic variance is largest for a single contiguous field and is reduced when the same area is split across separate fields (contiguous geometry would be the liberal assumption).
-- Flip side: extreme objects sit preferentially in overdense, protocluster-like regions, so conditioning on the observed density of a candidate's field can substantially change its significance (Jespersen+25b).
-- Next step: carry this through to the flux predictions.
+- For this paper: we ignore clustering, which lowers the predicted maximum, so our limits are conservative. Cosmic variance is largest for a single contiguous field and is reduced when the same area is split across separate fields (contiguous geometry would be the liberal assumption).
+- Jespersen+25b (with Carnall & Lovell): extreme objects sit preferentially in overdense, protocluster-like regions; conditioning on each galaxy's environment, the ultramassive quiescent galaxies at 3 < z < 5 are much less of a tension.
+-->
+
+---
+
+<div class="eyebrow">Next steps</div>
+
+# Where next?
+
+<div class="flex items-center" style="height: 82%">
+<div class="next-box">
+
+- **Redshift PDFs** marginalise the probability to exceed over $p(z)$
+- **Dust, AGN and bursty star formation** beyond the conservative limits here
+- **Wide areas** Euclid and Roman probe the bright end over much larger volumes
+- **Cosmic variance and environment** we are working on including these in the EVS framework
+
+</div>
+</div>
+
+<!--
+DRAFT: edit to your actual plans.
+- p(z): the offsets here use the published redshifts.
+- Cosmic variance: carry Jespersen+25a,b through to the flux predictions.
 -->
 
 ---
