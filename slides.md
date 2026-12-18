@@ -514,7 +514,7 @@ No dust · maximal nebular emission (no escaping ionising photons) · no cluster
 
 # Redshifting the brightest galaxy
 
-<SlideVideo src="/figures/spectrum_z.mp4" poster="/figures/spectrum_z.png" style="width: 100%"
+<SlideVideo src="/figures/spectrum_z.mp4" poster="/figures/spectrum_z.png" print="/figures/spectrum_z_end.png" style="width: 100%"
   aria-label="the fiducial spectrum of the brightest galaxy redshifting through F150W and F444W, with each band's flux tracking its EVS contours" />
 
 <!--

@@ -5,7 +5,8 @@ F444W (top), and its flux in each band tracking that band's EVS contours (bottom
 
 The spectrum is the fiducial model of the flux tables (exponential SFH, BPASS + Cloudy,
 Madau96 IGM), per unit mass, scaled by the EVS stellar mass percentiles for COSMOS-Web,
-so its band fluxes land on the contours. Writes public/figures/spectrum_z.{mp4,png}.
+so its band fluxes land on the contours. Writes public/figures/spectrum_z.{mp4,png}
+and spectrum_z_end.png.
 """
 import sys
 from pathlib import Path
@@ -142,9 +143,10 @@ def main():
         for i in range(NFRAMES + HOLD):
             frame(i)
             writer.grab_frame()
+    fig.savefig(f'{out}_end.png', dpi=200)  # the last frame, the still for the PDF
     frame(int(np.searchsorted(zs, 8.0)))
-    fig.savefig(f'{out}.png', dpi=200)
-    print(f'wrote {out}.mp4 and {out}.png')
+    fig.savefig(f'{out}.png', dpi=200)      # the poster, shown while the video loads
+    print(f'wrote {out}.mp4, {out}.png and {out}_end.png')
 
 
 if __name__ == '__main__':
