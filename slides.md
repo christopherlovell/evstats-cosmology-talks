@@ -283,6 +283,7 @@ Each looked improbable in ΛCDM: claims of tension, or of primordial **non-Gauss
 <div class="eyebrow">Extreme value statistics: none in significant tension (all &lt; 2<span class="normal-case">σ</span>)</div>
 
 - Over the **whole survey** (or sky), no significant tension
+- Include the **statistical errors** on each measured mass
 - Correct for **Eddington bias**: errors in the mass alongside a steep mass function means objects scatter to higher masses
 - **Mass calibration** errors can bias the inferred masses
 
@@ -561,7 +562,7 @@ clicks: 1
 
 <div class="eyebrow">This work · systematics</div>
 
-# The systematic budget
+# The systematic budget (illustrative)
 
 <div class="budget2 mt-4">
 <div class="evs-bg" aria-hidden="true">
